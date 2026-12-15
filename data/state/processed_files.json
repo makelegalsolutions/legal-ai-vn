@@ -850,5 +850,19 @@
     "text_length": 33819,
     "type": "pdf",
     "validated_at": "1779080228.8196838"
+  },
+  "58-2026-TT-BNNMT.pdf": {
+    "size": 3017142,
+    "source": "congbao",
+    "so_hieu": "58/2026/TT-BNNMT",
+    "crawled_at": "2026-12-15T09:58:51.648472",
+    "type": "pdf"
+  },
+  "24-2012-NĐ-CP.pdf": {
+    "size": 1307495,
+    "source": "congbao",
+    "so_hieu": "24/2012/NĐ-CP",
+    "crawled_at": "2026-12-15T09:58:51.648484",
+    "type": "pdf"
   }
 }

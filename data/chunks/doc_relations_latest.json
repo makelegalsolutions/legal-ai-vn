@@ -1818,5 +1818,40 @@
     "repeals": [],
     "replaces": [],
     "effective_date": ""
+  },
+  "58-2026-TT-BNNMT": {
+    "doc_id": "58-2026-TT-BNNMT",
+    "is_vbhn": false,
+    "version_id": "",
+    "file_name": "58-2026-TT-BNNMT.pdf",
+    "amends": [
+      "06-2018-TT-BNNPTNT",
+      "15-2008-QH12",
+      "200-2025-NĐ-CP",
+      "60-2020-QH14",
+      "53-2026-NĐ-CP",
+      "35-2018-QH14",
+      "76-2009-NĐ-CP",
+      "28-2018-QH14"
+    ],
+    "repeals": [],
+    "replaces": [],
+    "effective_date": ""
+  },
+  "24-2012-NĐ-CP": {
+    "doc_id": "24-2012-NĐ-CP",
+    "is_vbhn": false,
+    "version_id": "",
+    "file_name": "24-2012-NĐ-CP.pdf",
+    "amends": [
+      "232-2025-NĐ-CP",
+      "34-2025-TT-NHNN",
+      "96-2025-QH15",
+      "198-2026-NĐ-CP",
+      "16-2012-TT-NHNN"
+    ],
+    "repeals": [],
+    "replaces": [],
+    "effective_date": "26/12/2025"
   }
 }
