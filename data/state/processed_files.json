@@ -864,5 +864,12 @@
     "so_hieu": "24/2012/NĐ-CP",
     "crawled_at": "2026-12-15T09:58:51.648484",
     "type": "pdf"
+  },
+  "61-2026-TT-BNNMT.pdf": {
+    "size": 12663091,
+    "source": "congbao",
+    "so_hieu": "61/2026/TT-BNNMT",
+    "crawled_at": "2026-12-17T00:00:28.173158",
+    "type": "pdf"
   }
 }
