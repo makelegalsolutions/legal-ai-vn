@@ -1819,15 +1819,52 @@
     "replaces": [],
     "effective_date": ""
   },
-  "61-2026-TT-BNNMT": {
-    "doc_id": "61-2026-TT-BNNMT",
+  "80-2026-TT-BCT": {
+    "doc_id": "80-2026-TT-BCT",
     "is_vbhn": false,
     "version_id": "",
-    "file_name": "61-2026-TT-BNNMT.pdf",
+    "file_name": "80-2026-TT-BCT.pdf",
     "amends": [
       "35-2018-QH14",
-      "60-2024-QH15",
-      "116-2025-QH15"
+      "87-2025-QH15",
+      "187-2025-NĐ-CP",
+      "01-2008-TT-BKHCN",
+      "04-2009-TT-BKHCN",
+      "146-2025-QH15",
+      "98-2025-QH15",
+      "01-2021-QH15",
+      "123-2026-TT-BTC",
+      "328-2016-TT-BTC",
+      "03-2022-QH15",
+      "296-2026-NĐ-CP",
+      "26-2023-NĐ-CP",
+      "57-2024-QH15",
+      "56-2024-QH15",
+      "46-2014-QH13",
+      "44-2024-QH15",
+      "85-2024-NĐ-CP",
+      "46-2025-TT-BTC",
+      "64-2020-QH14",
+      "36-2025-TT-BTC",
+      "53-2025-TT-BCA",
+      "09-2025-QĐ-TTG",
+      "76-2009-NĐ-CP",
+      "25-2020-QĐ-TTG",
+      "06-2026-QH16",
+      "383-2026-NĐ-CP"
+    ],
+    "repeals": [],
+    "replaces": [],
+    "effective_date": "01/01/2027"
+  },
+  "08-2023-TT-BTTTT": {
+    "doc_id": "08-2023-TT-BTTTT",
+    "is_vbhn": false,
+    "version_id": "",
+    "file_name": "08-2023-TT-BTTTT.pdf",
+    "amends": [
+      "87-2025-QH15",
+      "187-2025-NĐ-CP"
     ],
     "repeals": [],
     "replaces": [],

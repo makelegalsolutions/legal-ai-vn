@@ -871,5 +871,19 @@
     "so_hieu": "61/2026/TT-BNNMT",
     "crawled_at": "2026-12-17T00:00:28.173158",
     "type": "pdf"
+  },
+  "80-2026-TT-BCT.pdf": {
+    "size": 3786968,
+    "source": "congbao",
+    "so_hieu": "80/2026/TT-BCT",
+    "crawled_at": "2026-12-18T04:55:03.829882",
+    "type": "pdf"
+  },
+  "08-2023-TT-BTTTT.pdf": {
+    "size": 642946,
+    "source": "congbao",
+    "so_hieu": "08/2023/TT-BTTTT",
+    "crawled_at": "2026-12-18T04:55:03.829889",
+    "type": "pdf"
   }
 }
