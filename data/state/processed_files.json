@@ -885,5 +885,12 @@
     "so_hieu": "08/2023/TT-BTTTT",
     "crawled_at": "2026-12-18T04:55:03.829889",
     "type": "pdf"
+  },
+  "171-2026-TT-BTC.pdf": {
+    "size": 8055022,
+    "source": "congbao",
+    "so_hieu": "171/2026/TT-BTC",
+    "crawled_at": "2026-12-18T12:27:52.333703",
+    "type": "pdf"
   }
 }
