@@ -1818,18 +1818,5 @@
     "repeals": [],
     "replaces": [],
     "effective_date": ""
-  },
-  "171-2026-TT-BTC": {
-    "doc_id": "171-2026-TT-BTC",
-    "is_vbhn": false,
-    "version_id": "",
-    "file_name": "171-2026-TT-BTC.pdf",
-    "amends": [
-      "60-2024-QH15",
-      "116-2025-QH15"
-    ],
-    "repeals": [],
-    "replaces": [],
-    "effective_date": ""
   }
 }
