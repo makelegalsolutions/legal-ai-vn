@@ -892,5 +892,12 @@
     "so_hieu": "171/2026/TT-BTC",
     "crawled_at": "2026-12-18T12:27:52.333703",
     "type": "pdf"
+  },
+  "433-2026-NĐ-CP.pdf": {
+    "size": 3149144,
+    "source": "congbao",
+    "so_hieu": "433/2026/NĐ-CP",
+    "crawled_at": "2026-12-21T04:59:36.415283",
+    "type": "pdf"
   }
 }
