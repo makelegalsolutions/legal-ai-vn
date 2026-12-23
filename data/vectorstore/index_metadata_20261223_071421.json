@@ -1,0 +1,10 @@
+{
+  "model_name": "intfloat/multilingual-e5-base",
+  "embedding_dim": 768,
+  "total_chunks": 13230,
+  "dataset_signature": "543157e801559674773c5e1f00c0afbf",
+  "faiss_index_type": "IndexFlatIP",
+  "normalized": true,
+  "created_at": "2026-12-23T07:14:21.575302",
+  "max_retrieval_chars": 1800
+}
