@@ -906,5 +906,19 @@
     "so_hieu": "76/2026/TT-BNNMT",
     "crawled_at": "2026-12-23T05:40:04.647932",
     "type": "pdf"
+  },
+  "42-2026-L-CTN.pdf": {
+    "size": 9397455,
+    "source": "congbao",
+    "so_hieu": "42/2026/L-CTN",
+    "crawled_at": "2026-12-25T05:32:28.461535",
+    "type": "pdf"
+  },
+  "136-2024-QH.pdf": {
+    "size": 1565365,
+    "source": "congbao",
+    "so_hieu": "136/2024/QH",
+    "crawled_at": "2026-12-25T05:32:28.461545",
+    "type": "pdf"
   }
 }
