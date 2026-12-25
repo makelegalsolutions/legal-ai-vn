@@ -1819,30 +1819,16 @@
     "replaces": [],
     "effective_date": ""
   },
-  "42-2026-L-CTN": {
-    "doc_id": "42-2026-L-CTN",
+  "43-2026-L-CTN": {
+    "doc_id": "43-2026-L-CTN",
     "is_vbhn": false,
     "version_id": "",
-    "file_name": "42-2026-L-CTN.pdf",
+    "file_name": "43-2026-L-CTN.pdf",
     "amends": [
-      "203-2025-QH15"
-    ],
-    "repeals": [],
-    "replaces": [],
-    "effective_date": ""
-  },
-  "136-2024-QH": {
-    "doc_id": "136-2024-QH",
-    "is_vbhn": false,
-    "version_id": "",
-    "file_name": "136-2024-QH.pdf",
-    "amends": [
-      "52-2024-NĐ-CP",
-      "14-2022-QH15",
-      "43-2024-QH15",
-      "24-2026-QH16",
-      "23-2026-QH16",
-      "112-2025-QH15"
+      "203-2025-QH15",
+      "60-2024-QH15",
+      "118-2025-QH15",
+      "54-2014-QH13"
     ],
     "repeals": [],
     "replaces": [],

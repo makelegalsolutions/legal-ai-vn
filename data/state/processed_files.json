@@ -920,5 +920,12 @@
     "so_hieu": "136/2024/QH",
     "crawled_at": "2026-12-25T05:32:28.461545",
     "type": "pdf"
+  },
+  "43-2026-L-CTN.pdf": {
+    "size": 2335775,
+    "source": "congbao",
+    "so_hieu": "43/2026/L-CTN",
+    "crawled_at": "2026-12-25T13:31:47.942622",
+    "type": "pdf"
   }
 }
