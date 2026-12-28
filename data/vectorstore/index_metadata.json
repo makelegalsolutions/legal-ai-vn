@@ -5,6 +5,6 @@
   "dataset_signature": "7d9ef9b9e45e3248320ebb0718bcbfb3",
   "faiss_index_type": "IndexFlatIP",
   "normalized": true,
-  "created_at": "2026-12-27T22:09:36.277529",
+  "created_at": "2026-12-28T05:51:48.592776",
   "max_retrieval_chars": 1800
 }
